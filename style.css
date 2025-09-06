@@ -1,0 +1,207 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'joti one';
+}
+#conteiner{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.joc{
+    width: 70%;
+    height: 80%;
+    display: flex;
+}
+#containerLeft{
+    height: 100%;
+    width: 37%;
+    background-color: #FAF5E4;
+}
+#containerMid{
+    height: 100%;
+    width: 26%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #3A506B;
+}
+#containerRight{
+    height: 100%;
+    width: 37%;
+    background-color: #FAF5E4;
+}
+.header{
+    background-color: #4C6A92;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    height: 4%;
+    width: 100%;
+
+}
+#headerMid{
+    display: flex;
+    justify-content: space-around;
+}
+.buttons{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.btn{
+    padding: 1em 2em;
+    border-radius: 50px;
+    border: 1px solid #F4D06F;
+    background-color: #F4D06F;
+    cursor: pointer;
+    color: #2E2E2E;
+    transition: 0.3s;;
+}
+.btn:hover{
+    box-shadow: 0 4px 4px black;
+    transform: translateY(-5px);
+    background-color: #4C6A92;
+    color: white;
+    border: 1px solid #4C6A92;
+}
+
+.score{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 96%;
+    font-size: 100px;
+}
+#scoreH{
+    color: #2E2E2E;
+}
+#scoreA{
+    color: #2E2E2E;
+}
+#scoreE{
+    font-size: 100px;
+    color:#2E2E2E;
+}
+#topblock{
+    width: 95%;
+    height: 300px;
+    background-color: #4C6A92;
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 7px;
+    overflow: hidden;
+    justify-content: flex-end;
+    
+}
+#buttonsM{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.btn1{
+    padding: 1em 2em;
+    border-radius: 50px;
+    border: 1px solid #4C6A92;
+    background-color: #4C6A92;
+    cursor: pointer;
+    color: #FFFFFF;
+    transition: 0.3s;
+}
+.btn1:hover{
+    box-shadow: 0 4px 4px white;
+    transform: translateY(-5px);
+    background-color: #4C6A92;
+    color: white;
+    border: 1px solid #4C6A92; 
+}
+#buttonsAI{
+    visibility: hidden;
+}
+#block{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+#round{
+    color: #2E2E2E
+}
+@media(max-width: 750px){
+    .joc{
+        width: 95%
+
+    }
+}
+@media(max-width: 550px){
+    .joc{
+        flex-direction: column;
+        height: 95vh
+        
+    }
+    #containerLeft{
+        width: 100%;
+        height: 30%;
+
+    }
+    #containerMid{
+        width: 100%;
+        height: 40%;
+    }
+    #containerRight{
+        width: 100%;
+        height: 30%;
+
+    }
+    .header{
+        height: 10%
+    }
+    .buttons{
+        margin-top: 5px
+    }
+    #scoreH{
+        font-size: 50px;
+    }
+    #scoreE{
+        font-size: 50px;
+    }
+    #scoreA{
+        font-size: 50px;
+    }
+    .score{
+        height: 120px;
+    }
+}
+@media(max-height: 450px) {
+    .joc{
+        height: 95vh
+        
+    }
+    .header{
+        height: 6%
+    }
+    .buttons{
+        margin-top: 5px
+    }
+    #scoreH{
+        font-size: 50px;
+    }
+    #scoreE{
+        font-size: 50px;
+    }
+    #scoreA{
+        font-size: 50px;
+    }
+    #topblock{
+        height: 170px;
+    }
+    #block{
+        justify-content: space-between;
+    }
+}
